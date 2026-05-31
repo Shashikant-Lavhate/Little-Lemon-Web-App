@@ -109,4 +109,5 @@ npm test
 
 ## License
 
-This project was created for educational and capstone evaluation purposes.
+This project was created for capstone evaluation purposes.
+
