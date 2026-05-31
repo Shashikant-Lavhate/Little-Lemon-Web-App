@@ -1,0 +1,71 @@
+:root {
+  --color-primary: #495e57;
+  --color-primary-dark: #3d514c;
+  --color-accent: #f4ce14;
+  --color-accent-hover: #e8c20f;
+  --color-highlight: #ee9979;
+  --color-light: #edefee;
+  --color-white: #ffffff;
+  --color-text: #333333;
+  --color-text-muted: #5c5c5c;
+  --color-error: #b91c1c;
+  --color-error-bg: #fef2f2;
+  --color-success: #166534;
+  --color-success-bg: #f0fdf4;
+  --font-display: 'Markazi Text', Georgia, serif;
+  --font-body: 'Karla', system-ui, sans-serif;
+  --radius: 8px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --focus-ring: 0 0 0 3px var(--color-accent), 0 0 0 5px var(--color-primary);
+  --max-width: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-light);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+}
+
+a {
+  color: var(--color-primary);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+address {
+  font-style: normal;
+}
